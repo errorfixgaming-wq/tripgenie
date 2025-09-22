@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tourist Survey - Home</title>
+  <link rel="stylesheet" href="home.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="background-icons">
+    <i class="fas fa-plane"></i>
+    <i class="fas fa-compass"></i>
+    <i class="fas fa-globe"></i>
+  </div>
+
+  <!-- Welcome message + Quote (top) -->
+  <header class="top-area">
+    <h2 class="welcome-msg">😊 Welcome Traveler! Ready for your next adventure?</h2>
+    <p id="quote" class="quote">"Travel is the only thing you buy that makes you richer."</p>
+  </header>
+
+  <!-- Main Card -->
+  <div class="home-card">
+    <!-- Quick Tip -->
+    <div class="quick-tip">✨ Did you know? Our AI coach can generate trips in seconds!</div>
+
+    <!-- Illustration -->
+    <div class="illustration">
+      <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Traveler Illustration"/>
+    </div>
+
+    <!-- Options Grid -->
+    <div class="options-container">
+      <div class="option"><i class="fas fa-robot"></i><span>AI Chatbot Travel Coach</span></div>
+      <div class="option"><i class="fas fa-calendar-check"></i><span>Personalized Itinerary</span></div>
+      <div class="option"><i class="fas fa-map-marked-alt"></i><span>Destination Discovery</span></div>
+      <div class="option"><i class="fas fa-wallet"></i><span>Budget Tracking</span></div>
+      <div class="option"><i class="fas fa-traffic-light"></i><span>Traffic</span></div>
+      <div class="option"><i class="fas fa-car"></i><span>Live Traffic Updates</span></div>
+      <div class="option"><i class="fas fa-calendar-alt"></i><span>Photo Calendar</span></div>
+      <div class="option"><i class="fas fa-hospital"></i><span>Hospitals & Medical</span></div>
+    </div>
+
+    <!-- Weather Widget -->
+    <div class="weather-widget">
+      <h3><i class="fas fa-cloud-sun"></i> Weather Update</h3>
+      <p id="weather">Loading weather...</p>
+    </div>
+
+    <!-- Featured Destinations -->
+    <div class="featured-destinations">
+      <h3>🌍 Featured Destinations</h3>
+      <div class="destinations-scroll">
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Taj_Mahal_in_India.jpg" alt="Taj Mahal"/>
+          <p><strong>Taj Mahal</strong><br>Agra, Uttar Pradesh<br>Iconic white marble mausoleum, UNESCO World Heritage Site.</p>
+        </div>
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Gateway_of_India%2C_Mumbai.jpg" alt="Gateway of India"/>
+          <p><strong>Gateway of India</strong><br>Mumbai, Maharashtra<br>Historic arch monument overlooking the Arabian Sea.</p>
+        </div>
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Hawa_Mahal_2011.jpg" alt="Hawa Mahal"/>
+          <p><strong>Hawa Mahal</strong><br>Jaipur, Rajasthan<br>"Palace of Winds" with unique honeycomb architecture.</p>
+        </div>
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Golden_Temple%2C_Amritsar.jpg" alt="Golden Temple"/>
+          <p><strong>Golden Temple</strong><br>Amritsar, Punjab<br>Sacred Sikh temple, famous for its golden facade.</p>
+        </div>
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Meenakshi_Amman_Temple%2C_Madurai.jpg" alt="Meenakshi Temple"/>
+          <p><strong>Meenakshi Temple</strong><br>Madurai, Tamil Nadu<br>Ancient Hindu temple with colorful gopurams.</p>
+        </div>
+        <div class="destination-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Victoria_Memorial%2C_Kolkata.jpg" alt="Victoria Memorial"/>
+          <p><strong>Victoria Memorial</strong><br>Kolkata, West Bengal<br>Marble museum and gardens, colonial architecture.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logout -->
+    <button class="btn logout" onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Bottom Toolbar (links added) -->
+  <div class="bottom-toolbar">
+    <a class="tool" href="home.html"><i class="fas fa-home"></i><span>Home</span></a>
+    <a class="tool" href="discover.html"><i class="fas fa-compass"></i><span>Discover</span></a>
+    <a class="tool" href="trips.html"><i class="fas fa-suitcase-rolling"></i><span>My Trips</span></a>
+    <a class="tool" href="chat.html"><i class="fas fa-comment-dots"></i><span>Chat</span></a>
+    <!-- Profile links to login page so users can sign in/out -->
+    <a class="tool" href="login.html"><i class="fas fa-user"></i><span>Profile</span></a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

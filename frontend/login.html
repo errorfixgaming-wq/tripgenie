@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourist Survey - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2 class="logo">Tourist Survey</h2>
+    <p class="tagline">Discover. Explore. Share.</p>
+
+    <!-- Login Form -->
+    <form onsubmit="return login(event)">
+      <input type="text" id="username" placeholder="Enter Username" required>
+      <input type="password" id="password" placeholder="Enter Password" required>
+      <button type="submit" class="btn login">Login</button>
+      <button type="button" class="btn guest" onclick="guest()">Continue as Guest</button>
+    </form>
+
+    <p class="switch-page">
+      Don’t have an account? <a href="signup.html">Sign up</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

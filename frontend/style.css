@@ -1,0 +1,95 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #001f3f; /* Navy Blue */
+}
+
+/* Card */
+.card {
+  width: 350px;
+  text-align: center;
+  background: linen; /* Linen color */
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Logo & Tagline */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #001f3f; /* Navy text */
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Form inputs */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: #fff; /* White input box */
+  color: #000;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 25px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login {
+  background: #001f3f; /* Navy Blue */
+  color: #fff;
+}
+.login:hover {
+  background: #003366;
+}
+
+.guest {
+  background: transparent;
+  border: 2px solid #001f3f;
+  color: #001f3f;
+}
+.guest:hover {
+  background: rgba(0, 31, 63, 0.1);
+}
+
+/* Switch page */
+.switch-page {
+  margin-top: 1rem;
+  color: #001f3f;
+  font-size: 0.85rem;
+}
+.switch-page a {
+  color: #ff8c1a;
+  text-decoration: none;
+}
+.switch-page a:hover {
+  text-decoration: underline;
+}
